@@ -60,7 +60,7 @@ const page = (url, title, desc, body, og = 'default') => {
 <header><div class="in"><a class="name" href="/">${NAME}</a><nav aria-label="Main">${nav.map(([h, t, label]) => `<a href="${h}"${label ? ` aria-label="${label}"` : ''}${url.startsWith(h) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div></header>
 <main id="main">${body}</main>
 <footer class="band"><div class="in"><div class="links">${[['/overview/', 'Overview'], ['/objections/', 'Objections'], ['/about/', 'About and disclaimers'], ['/ya-got-us/', 'Ya got us'], ['/sources/', 'Sources'], ['/contributing/', 'Contribute'], [REPO, 'GitHub']].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
-<p>Also known as the Non-Daily-Show Framework. This is a working draft and a parody with one joke article. It is not a campaign, and Ronny Chieng is not a candidate and has not agreed to any of this. Not affiliated with or endorsed by <i>The Daily Show</i>, <i>America (The Book)</i>, any network, or any person or organization named here. Not legal advice.</p>
+<p>Also known as the Non-Daily-Show Framework. This is a working draft and a parody with one joke article. It is not a campaign, and Ronny Chieng and Jon Stewart are not candidates and have not agreed to any of this. Not affiliated with or endorsed by <i>The Daily Show</i>, <i>America (The Book)</i>, any network, or any person or organization named here. Not legal advice.</p>
 <p>No cookies, no ads, no donations. We count visits with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, which doesn’t use cookies. Text is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></div></footer>
 <script src="/share.js" type="module"></script></body></html>`;
   const out = `dist${url}${url.endsWith('/') ? 'index.html' : ''}`;
@@ -93,8 +93,8 @@ page('/', NAME, 'Eight draft constitutional amendments to fix American self-gove
 <p class="note">A serious reform framework, plus one joke (the red button). Working draft: no expert has reviewed or endorsed it yet.</p>
 <a class="btn" href="/the-fix/">What we’re doing</a><a class="btn alt" href="/amendments/">See the eight amendments</a><br><a class="btn pres" href="/article-the-last/">★ Ronny Chieng for Pres ★</a></div>${capitol(ams.map(a => a.url))}</div></section>
 <section class="band"><div class="in"><h2 style-none>Eight parts to replace</h2>${list}</div></section>
-<section class="band joke"><div class="in"><h2>Also, Ronny Chieng for President</h2>
-<p>This is the joke. It’s the only one. Chieng is not running and hasn’t agreed to anything. Chieng also can’t be president, because the Constitution requires a “natural born Citizen”. So our silliest idea is the one that most clearly needs an amendment.</p>
+<section class="band joke"><div class="in"><h2>Jon won’t run. So Ronny has to.</h2>
+<p>This is the joke. It’s the only one. People keep asking Jon Stewart to run for president, and Stewart keeps not doing it. Next in line: Ronny Chieng, who isn’t running either and hasn’t agreed to anything. Chieng also can’t be president, because the Constitution requires a “natural born Citizen”. So our silliest idea is the one that most clearly needs an amendment.</p>
 <a class="btn" href="/article-the-last/">Read Article the Last</a></div></section>
 <section class="band"><div class="in two"><div><h2>Most of it doesn’t need an amendment</h2><p>Congress could end secret election money, ban stock trading and close the revolving door next session. We list 29 laws it could pass without touching the Constitution.</p><p><a href="/laws/">See the companion laws</a></p></div>
 <div><h2>A convention has real risks</h2><p>The states can propose amendments without Congress, but it has never been done. We explain what could go wrong and which rules to set first.</p><p><a href="/convention/">How a convention would work</a></p></div>

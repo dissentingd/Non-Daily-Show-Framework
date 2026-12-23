@@ -39,14 +39,14 @@ Yes, that same company also owns Comedy Central and HBO. We noticed.
 
 There is evidence that attention matters. Researchers who study regulatory capture found that press coverage can help the public win against better organized interests. [[CAPTURE]](sources/SOURCES.md#capture)
 
-So we added one ridiculous plank: **[Ronny Chieng for President](framework/05-article-the-last.md)**. Then we hope for this:
+So we added one ridiculous plank. People keep asking Jon Stewart to run for president, and Jon won't. So Ronny has to: **[Ronny Chieng for President](framework/05-article-the-last.md)**. Then we hope for this:
 
 1. ***The Daily Show* mocks it.** One of its own is on the ticket, so it's hard to resist. People hear that the framework exists.
 2. ***Last Week Tonight* explains it.** The twist is that everything except the president is legitimate, and the stunt might work. People learn what's in it.
 3. ***South Park* makes a worse one.** Cartman is installed as president, with policies to match. People who avoid politics hear about it too.
 4. **People come here** and find eight serious amendments, with sources and the best arguments against each.
 
-We can't make any of this happen. None of these shows is involved, and neither is Chieng, who isn't running and hasn't agreed to anything.
+We can't make any of this happen. None of these shows is involved, and neither are Chieng and Stewart, who aren't running and haven't agreed to anything.
 
 **Isn't that manipulative?** It would be if we hid it. You're reading the whole plan, and it has been public since the first day. If you found your way here through the joke: [ya got us](YA-GOT-US.md).
 

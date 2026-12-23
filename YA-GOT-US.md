@@ -6,7 +6,7 @@ You looked behind the joke and found a constitutional reform framework. Congratu
 
 **Is this a trick?** No. The plan has been public from the first day. [Here is the whole thing.](THE-FIX.md)
 
-**Is Ronny Chieng really running?** No. Chieng has not agreed to any of this. Chieng was also born in Malaysia, so the Constitution does not currently allow it. That is the joke, and it is also a surprisingly good civics lesson.
+**Is Ronny Chieng really running?** No. The joke is that Jon Stewart won't, so Ronny has to. Chieng has not agreed to any of this. Chieng was also born in Malaysia, so the Constitution does not currently allow it. That is the other half of the joke, and it is also a surprisingly good civics lesson.
 
 **Who is behind it?** Not a party, a campaign, a network or a donor. It is an open document that anyone can read, criticize and copy.
 

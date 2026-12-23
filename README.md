@@ -11,7 +11,7 @@ Americans broadly agree that government answers to donors, insiders and incumben
 So we did two things:
 
 1. **Pulled the best ideas into one framework**: eight draft constitutional amendments, plus the ordinary laws that should go with them.
-2. **Added Ronny Chieng for President**, because nobody shares a PDF.
+2. **Added Ronny Chieng for President**, because Jon Stewart won't run and nobody shares a PDF.
 
 Everything here is meant seriously except [Article the Last](framework/05-article-the-last.md). It is the only fake part, and it is labeled.
 
@@ -48,7 +48,7 @@ One wrinkle: Comedy Central and HBO have had the same corporate parent [since Oc
 
 ## Disclaimers, also serious
 
-- **This is not a campaign.** Ronny Chieng has not agreed to, approved or been asked about any of this, and is not a candidate. We raise no money, spend no money on ads, and ask nobody to vote for anyone.
+- **This is not a campaign.** Ronny Chieng and Jon Stewart have not agreed to, approved or been asked about any of this, and are not candidates. We raise no money, spend no money on ads, and ask nobody to vote for anyone.
 - **No affiliation.** This project is not connected to or endorsed by *The Daily Show*, *Last Week Tonight*, *South Park*, their networks, their owners, or any person named here.
 - **No borrowed authority.** Citing an organization means we used its published work. It does not mean the organization supports this framework.
 - **Not legal advice.** The amendment text is a draft for argument.

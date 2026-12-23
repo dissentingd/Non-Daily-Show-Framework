@@ -86,3 +86,6 @@ Carey, Niemi, Powell and Moncrief, ["The Effects of Term Limits on State Legisla
 
 ### IRELAND
 [LSE](https://blogs.lse.ac.uk/politicsandpolicy/irish-referendums-deliberative-assemblies) and [*Frontiers in Political Science*](https://doi.org/10.3389/fpos.2020.591983) on Irish assemblies and referendums. *Secondary.*
+
+### STEWART
+On Jon Stewart not running: [Fox News](https://www.foxnews.com/media/jon-stewart-dismisses-call-run-office-warns-not-trust-tv-stars-political-leaders) (January 20, 2026) and [AFP, via *The Times of Israel*](https://www.timesofisrael.com/online-campaign-seeks-to-guilt-trip-jon-stewart-into-running-for-us-president/) (December 12, 2026), which says Stewart "has expressed no interest" so far. Stewart dismissed the idea but did not formally rule it out. Contract: [Variety](https://variety.com/2026/tv/news/jon-stewart-daily-show-host-2028-1236916557/). Used only in the joke. **Time-sensitive.** *Secondary.*
