@@ -63,6 +63,6 @@ footer{background:var(--dark);color:#e6e4dc;font-size:15px}
 footer a{color:var(--sign)}footer p{max-width:46em}
 footer .links{display:flex;flex-wrap:wrap;gap:0 24px}footer .links a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:none}}
-@media(max-width:600px){body{font-size:16px}header .in{padding-bottom:6px}nav{gap:0 9px;font-size:14px}nav a{min-height:44px}table{font-size:14px}.doc blockquote{padding:4px 16px}}
+@media(max-width:600px){body{font-size:16px}header .in{padding-bottom:6px}nav{gap:0 9px;font-size:14px}nav a{min-height:44px}nav .wide{display:none}table{font-size:14px}.doc blockquote{padding:4px 16px}}
 @media print{header nav,footer,.btn,.pn{display:none}}
 thead:not(:has(th:not(:empty))){display:none}

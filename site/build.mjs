@@ -45,7 +45,7 @@ const render = (text, file) => {
 };
 
 const pages = [];
-const nav = [['/the-fix/', 'The Fix'], ['/amendments/', 'Amendments'], ['/laws/', 'Laws'], ['/convention/', 'Convention'], ['/article-the-last/', 'Joke']];
+const nav = [['/the-fix/', '<span class="wide">The&nbsp;</span>Fix', 'The Fix'], ['/amendments/', 'Amend<span class="wide">ments</span>', 'Amendments'], ['/laws/', 'Laws'], ['/convention/', 'Convention'], ['/article-the-last/', 'Joke'], ['/ya-got-us/', 'Ya got us']];
 const page = (url, title, desc, body, og = 'default') => {
   const full = url === '/' ? `${NAME}: ${SUB}` : `${title} | ${NAME}`;
   const html = `<!doctype html>
@@ -56,7 +56,7 @@ const page = (url, title, desc, body, og = 'default') => {
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="in"><a class="name" href="/">${NAME}</a><nav aria-label="Main">${nav.map(([h, t]) => `<a href="${h}"${url.startsWith(h) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div></header>
+<header><div class="in"><a class="name" href="/">${NAME}</a><nav aria-label="Main">${nav.map(([h, t, label]) => `<a href="${h}"${label ? ` aria-label="${label}"` : ''}${url.startsWith(h) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div></header>
 <main id="main">${body}</main>
 <footer class="band"><div class="in"><div class="links">${[['/overview/', 'Overview'], ['/objections/', 'Objections'], ['/about/', 'About and disclaimers'], ['/ya-got-us/', 'Ya got us'], ['/sources/', 'Sources'], ['/contributing/', 'Contribute'], [REPO, 'GitHub']].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
 <p>Also known as the Non-Daily-Show Framework. This is a working draft and a parody with one joke article. It is not a campaign, and Ronny Chieng is not a candidate and has not agreed to any of this. Not affiliated with or endorsed by <i>The Daily Show</i>, <i>America (The Book)</i>, any network, or any person or organization named here. Not legal advice.</p>
