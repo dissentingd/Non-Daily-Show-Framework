@@ -3,7 +3,7 @@ import { readFileSync as read, writeFileSync, mkdirSync, rmSync, cpSync, copyFil
 import { dirname, posix } from 'node:path';
 import { Marked } from 'marked';
 import capitol from './capitol.mjs';
-import ronny from './ronny.mjs';
+import ronny, { banner } from './ronny.mjs';
 
 const SITE = 'https://americathefix.com', REPO = 'https://github.com/dissentingd/Non-Daily-Show-Framework';
 const NAME = 'America (The Fix)', SUB = 'A Citizen’s Guide to Democracy In Action';
@@ -88,6 +88,7 @@ const blurbs = [
 const list = `<ol class="parts">${ams.map((a, i) => `<li><a href="${a.url}"><span class="n">${a.n}</span><span><b>${esc(a.title)}</b>${blurbs[i]}</span></a></li>`).join('')}</ol>`;
 
 page('/', NAME, 'Eight draft constitutional amendments to fix American self-government, the ordinary laws to go with them, and one joke.', `
+<a class="strip" href="/article-the-last/">${banner}</a>
 <section class="band sign hero"><div class="in"><div><h1>America<br>(The Fix)</h1><p class="sub">${SUB}</p>
 <p>The government works fine for the people who can afford the service plan. Here are eight parts to replace, with instructions.</p>
 <p class="note">A serious reform framework, plus one joke (the red button). Working draft: no expert has reviewed or endorsed it yet.</p>
