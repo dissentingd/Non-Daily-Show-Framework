@@ -26,6 +26,8 @@ Everything here is meant seriously except [Article the Last](framework/05-articl
 
 ## Read it
 
+Start with **[The Fix](THE-FIX.md)**: what we're doing and why.
+
 1. [Overview](framework/00-overview.md): the whole argument in a few minutes
 2. [The eight amendments](framework/01-amendments.md): draft text, reasons, and the best case against each
 3. [The companion laws](framework/02-companion-laws.md): what Congress could pass without touching the Constitution
@@ -38,12 +40,7 @@ Found out what we're up to? [Ya got us.](YA-GOT-US.md)
 
 ## The plan, stated openly
 
-The *Federalist Papers* ran in newspapers because that was where the public was. Today a good part of the public is watching comedy. So:
-
-1. **Publish a real framework with one ridiculous plank.** You are here.
-2. **Hope *The Daily Show* makes fun of it.** One of its own is on the ticket.
-3. **Hope *Last Week Tonight* spends 25 minutes explaining that it is, annoyingly, legitimate.**
-4. **Hope *South Park* writes a worse one** and installs Cartman.
+We hope *The Daily Show* mocks this, *Last Week Tonight* explains that it is legitimate, and *South Park* writes a worse one. Then people come to read the real thing. **[The Fix](THE-FIX.md)** explains the whole plan, including what happens after the jokes.
 
 None of these shows has any part in this. We are saying the plan out loud because a reform project about transparency should not have a secret media strategy.
 

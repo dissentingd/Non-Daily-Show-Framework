@@ -11,7 +11,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const slug = s => s.toLowerCase().replace(/<[^>]+>|[*`]/g, '').replace(/&#39;|&quot;/g, '').replace(/[^\w\- ]/g, '').trim().replace(/ /g, '-');
 
 const route = {
-  'README.md': '/about/', 'YA-GOT-US.md': '/ya-got-us/', 'CONTRIBUTING.md': '/contributing/', 'LICENSE': `${REPO}/blob/main/LICENSE`,
+  'README.md': '/about/', 'THE-FIX.md': '/the-fix/', 'YA-GOT-US.md': '/ya-got-us/', 'CONTRIBUTING.md': '/contributing/', 'LICENSE': `${REPO}/blob/main/LICENSE`,
   'framework/00-overview.md': '/overview/', 'framework/01-amendments.md': '/amendments/', 'framework/02-companion-laws.md': '/laws/',
   'framework/03-convention.md': '/convention/', 'framework/04-objections.md': '/objections/',
   'framework/05-article-the-last.md': '/article-the-last/', 'sources/SOURCES.md': '/sources/',
@@ -45,7 +45,7 @@ const render = (text, file) => {
 };
 
 const pages = [];
-const nav = [['/amendments/', 'Amendments'], ['/laws/', 'Laws'], ['/convention/', 'Convention'], ['/objections/', 'Objections'], ['/article-the-last/', 'Joke']];
+const nav = [['/the-fix/', 'The Fix'], ['/amendments/', 'Amendments'], ['/laws/', 'Laws'], ['/convention/', 'Convention'], ['/article-the-last/', 'Joke']];
 const page = (url, title, desc, body, og = 'default') => {
   const full = url === '/' ? `${NAME}: ${SUB}` : `${title} | ${NAME}`;
   const html = `<!doctype html>
@@ -58,7 +58,7 @@ const page = (url, title, desc, body, og = 'default') => {
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="in"><a class="name" href="/">${NAME}</a><nav aria-label="Main">${nav.map(([h, t]) => `<a href="${h}"${url.startsWith(h) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div></header>
 <main id="main">${body}</main>
-<footer class="band"><div class="in"><div class="links">${[['/overview/', 'Overview'], ['/about/', 'About and disclaimers'], ['/ya-got-us/', 'Ya got us'], ['/sources/', 'Sources'], ['/contributing/', 'Contribute'], [REPO, 'GitHub']].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
+<footer class="band"><div class="in"><div class="links">${[['/overview/', 'Overview'], ['/objections/', 'Objections'], ['/about/', 'About and disclaimers'], ['/ya-got-us/', 'Ya got us'], ['/sources/', 'Sources'], ['/contributing/', 'Contribute'], [REPO, 'GitHub']].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
 <p>Also known as the Non-Daily-Show Framework. This is a working draft and a parody with one joke article. It is not a campaign, and Ronny Chieng is not a candidate and has not agreed to any of this. Not affiliated with or endorsed by <i>The Daily Show</i>, <i>America (The Book)</i>, any network, or any person or organization named here. Not legal advice.</p>
 <p>No cookies, no trackers, no donations. Text is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></div></footer>
 <script src="/share.js" type="module"></script></body></html>`;
@@ -90,7 +90,7 @@ page('/', NAME, 'Eight draft constitutional amendments to fix American self-gove
 <section class="band sign hero"><div class="in"><div><h1>America<br>(The Fix)</h1><p class="sub">${SUB}</p>
 <p>The government works fine for the people who can afford the service plan. Here are eight parts to replace, with instructions.</p>
 <p class="note">A serious reform framework, plus one joke. Working draft: no expert has reviewed or endorsed it yet.</p>
-<a class="btn" href="/amendments/">See the eight fixes</a><a class="btn alt" href="/overview/">Read the overview</a></div>${capitol(ams.map(a => a.url))}</div></section>
+<a class="btn" href="/the-fix/">What we’re doing</a><a class="btn alt" href="/amendments/">See the eight amendments</a></div>${capitol(ams.map(a => a.url))}</div></section>
 <section class="band"><div class="in"><h2 style-none>Eight parts to replace</h2>${list}</div></section>
 <section class="band joke"><div class="in"><h2>Also, Ronny Chieng for President</h2>
 <p>This is the joke. It’s the only one. Chieng is not running and hasn’t agreed to anything. Chieng also can’t be president, because the Constitution requires a “natural born Citizen”. So our silliest idea is the one that most clearly needs an amendment.</p>
@@ -98,7 +98,7 @@ page('/', NAME, 'Eight draft constitutional amendments to fix American self-gove
 <section class="band"><div class="in two"><div><h2>Most of it doesn’t need an amendment</h2><p>Congress could end secret election money, ban stock trading and close the revolving door next session. We list 29 laws it could pass without touching the Constitution.</p><p><a href="/laws/">See the companion laws</a></p></div>
 <div><h2>A convention has real risks</h2><p>The states can propose amendments without Congress, but it has never been done. We explain what could go wrong and which rules to set first.</p><p><a href="/convention/">How a convention would work</a></p></div>
 <div><h2>Tell us why we’re wrong</h2><p>Every amendment comes with the best case against it. If you have a better one, we want it, especially if you’re a lawyer, a former regulator or annoyed.</p><p><a href="/contributing/">Send an objection</a></p></div>
-<div><h2>Yes, this is a media stunt</h2><p>We hope comedy shows make fun of it so that people read it. We’re saying so up front, because a project about transparency shouldn’t have a secret plan.</p><p><a href="/about/">Read the plan</a></p></div></div></section>`.replace(' style-none', ''));
+<div><h2>Yes, this is a media stunt</h2><p>We hope comedy shows make fun of it so that people read it. We’re saying so up front, because a project about transparency shouldn’t have a secret plan.</p><p><a href="/the-fix/">Read the whole plan</a></p></div></div></section>`.replace(' style-none', ''));
 
 page('/amendments/', 'The eight amendments', 'Eight draft constitutional amendments, each with its text, the reasons for it and the best case against it.',
   `<div class="band"><div class="in"><h1>The eight amendments</h1><p>Each would go to the states separately, so nobody has to accept the whole set. This is draft text for argument, not finished legal language. Numbers in the text are opening positions unless a source is given.</p>${list}</div></div>`);
@@ -114,6 +114,7 @@ const doc = (file, desc, text = md(file), og) => {
   const title = text.match(/^# (.+)/m)[1];
   page(route[file], title, desc, `<article class="band"><div class="doc${og === 'joke' ? ' parody' : ''}">${render(text, file)}${share}</div></article>`, og);
 };
+doc('THE-FIX.md', 'We wrote a serious plan to repair American government and put a comedian on top so people would look. Here is the whole plan.');
 doc('framework/00-overview.md', 'The whole argument in a few minutes: what is broken, what we would change, and how contested each idea is.');
 doc('framework/02-companion-laws.md', '29 laws Congress could pass without touching the Constitution.');
 doc('framework/03-convention.md', 'How an Article V convention works, what could go wrong, and ten safeguards.');
@@ -124,7 +125,7 @@ doc('CONTRIBUTING.md', 'The most useful thing you can do is prove part of this w
 doc('sources/SOURCES.md', 'Every source we used, and how closely we have read it so far.');
 const readme = md('README.md'), from = readme.indexOf('## The plan, stated openly');
 if (from < 0) throw new Error('README is missing "The plan, stated openly"');
-doc('README.md', 'Who we are not, what the plan is, and why it runs through comedy.', '# About this project\n\n' + readme.slice(from));
+doc('README.md', 'What this project is and is not: disclaimers, affiliations and license.', '# About this project\n\n' + readme.slice(from));
 page('/404.html', 'Page not found', 'This page does not exist.', '<div class="band sign"><div class="doc"><h1>This page has been filibustered</h1><p>It may exist, but we can’t bring it to the floor. <a href="/">Go back to the start</a>, or see <a href="/amendments/7-a-right-to-a-vote/">Amendment 7</a>.</p></div></div>');
 
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('')}</urlset>`);
