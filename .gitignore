@@ -1,0 +1,6 @@
+# Third-party papers keep their own copyrights: link, do not republish
+sources/originals/
+
+# Local working notes
+CLAUDE.md
+.claude/
