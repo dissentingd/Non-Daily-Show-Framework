@@ -3,6 +3,7 @@ import { readFileSync as read, writeFileSync, mkdirSync, rmSync, cpSync, copyFil
 import { dirname, posix } from 'node:path';
 import { Marked } from 'marked';
 import capitol from './capitol.mjs';
+import ronny from './ronny.mjs';
 
 const SITE = 'https://americathefix.com', REPO = 'https://github.com/dissentingd/Non-Daily-Show-Framework';
 const NAME = 'America (The Fix)', SUB = 'A Citizen’s Guide to Democracy In Action';
@@ -89,8 +90,8 @@ const list = `<ol class="parts">${ams.map((a, i) => `<li><a href="${a.url}"><spa
 page('/', NAME, 'Eight draft constitutional amendments to fix American self-government, the ordinary laws to go with them, and one joke.', `
 <section class="band sign hero"><div class="in"><div><h1>America<br>(The Fix)</h1><p class="sub">${SUB}</p>
 <p>The government works fine for the people who can afford the service plan. Here are eight parts to replace, with instructions.</p>
-<p class="note">A serious reform framework, plus one joke. Working draft: no expert has reviewed or endorsed it yet.</p>
-<a class="btn" href="/the-fix/">What we’re doing</a><a class="btn alt" href="/amendments/">See the eight amendments</a></div>${capitol(ams.map(a => a.url))}</div></section>
+<p class="note">A serious reform framework, plus one joke (the red button). Working draft: no expert has reviewed or endorsed it yet.</p>
+<a class="btn" href="/the-fix/">What we’re doing</a><a class="btn alt" href="/amendments/">See the eight amendments</a><br><a class="btn pres" href="/article-the-last/">★ Ronny Chieng for Pres ★</a></div>${capitol(ams.map(a => a.url))}</div></section>
 <section class="band"><div class="in"><h2 style-none>Eight parts to replace</h2>${list}</div></section>
 <section class="band joke"><div class="in"><h2>Also, Ronny Chieng for President</h2>
 <p>This is the joke. It’s the only one. Chieng is not running and hasn’t agreed to anything. Chieng also can’t be president, because the Constitution requires a “natural born Citizen”. So our silliest idea is the one that most clearly needs an amendment.</p>
@@ -112,7 +113,7 @@ ams.forEach((a, i) => {
 
 const doc = (file, desc, text = md(file), og) => {
   const title = text.match(/^# (.+)/m)[1];
-  page(route[file], title, desc, `<article class="band"><div class="doc${og === 'joke' ? ' parody' : ''}">${render(text, file)}${share}</div></article>`, og);
+  page(route[file], title, desc, `${og === 'joke' ? `<div class="poster">${ronny}</div>` : ''}<article class="band"><div class="doc${og === 'joke' ? ' parody' : ''}">${render(text, file)}${share}</div></article>`, og);
 };
 doc('THE-FIX.md', 'We wrote a serious plan to repair American government and put a comedian on top so people would look. Here is the whole plan.');
 doc('framework/00-overview.md', 'The whole argument in a few minutes: what is broken, what we would change, and how contested each idea is.');
