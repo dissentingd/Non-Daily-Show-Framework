@@ -61,7 +61,7 @@ const page = (url, title, desc, body, og = 'default') => {
 <main id="main">${body}</main>
 <footer class="band"><div class="in"><div class="links">${[['/overview/', 'Overview'], ['/objections/', 'Objections'], ['/about/', 'About and disclaimers'], ['/ya-got-us/', 'Ya got us'], ['/sources/', 'Sources'], ['/contributing/', 'Contribute'], [REPO, 'GitHub']].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
 <p>Also known as the Non-Daily-Show Framework. This is a working draft and a parody with one joke article. It is not a campaign, and Ronny Chieng is not a candidate and has not agreed to any of this. Not affiliated with or endorsed by <i>The Daily Show</i>, <i>America (The Book)</i>, any network, or any person or organization named here. Not legal advice.</p>
-<p>No cookies, no trackers, no donations. Text is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></div></footer>
+<p>No cookies, no ads, no donations. We count visits with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, which doesn’t use cookies. Text is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></div></footer>
 <script src="/share.js" type="module"></script></body></html>`;
   const out = `dist${url}${url.endsWith('/') ? 'index.html' : ''}`;
   mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);

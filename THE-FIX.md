@@ -88,6 +88,7 @@ If you can, please do. This plan depends on people we don't know yet, and you ma
 - **Lawyers, scholars, former regulators and legislative staff:** pick one amendment and tell us where it breaks. [Post an objection or correction](https://github.com/dissentingd/Non-Daily-Show-Framework/issues/new?template=objection.md).
 - **Writers, editors and researchers:** check a source, clarify a paragraph or suggest a better joke for the one article that's allowed to have them. [How to contribute](CONTRIBUTING.md).
 - **People who know a state legislator or their staff:** ask which amendment they would support, and tell us what they say if they're happy for it to be public.
+- **Funnier than us?** Tell us what to add or change. [Post your idea](https://github.com/dissentingd/Non-Daily-Show-Framework/issues/new).
 
 Posting needs a free GitHub account, and **posts are public**. Please don't include anyone's private contact details.
 
