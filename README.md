@@ -2,6 +2,8 @@
 
 **A serious plan to fix American self-government, plus one joke.**
 
+Website: **[americathefix.com](https://americathefix.com)**, *America (The Fix): A Citizen's Guide to Democracy In Action*
+
 > **Status: v0.1 working draft, December 2026.** No lawyer, scholar or organization has reviewed or endorsed it yet. That is the next step, and [you can help](CONTRIBUTING.md).
 
 Americans broadly agree that government answers to donors, insiders and incumbents before it answers to them. The fixes are not a mystery. Commissions, scholars and legislators of every stripe have been writing them down for years, in long PDFs that few people read.

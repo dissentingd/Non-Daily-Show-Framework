@@ -4,3 +4,8 @@ sources/originals/
 # Local working notes
 CLAUDE.md
 .claude/
+
+# Site build
+node_modules/
+dist/
+.wrangler/

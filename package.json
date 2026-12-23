@@ -1,0 +1,11 @@
+{
+  "name": "americathefix",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node site/build.mjs" },
+  "dependencies": {
+    "@fontsource/barlow": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0",
+    "marked": "^15.0.0"
+  }
+}
